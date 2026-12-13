@@ -1,0 +1,6 @@
+{
+  "name": "Bastion Tático 3D",
+  "description": "Jogo mobile vertical de Tower Defense 3D tático com sinergias de facção, captura de inimigos, mentor pesquisador e estúdio de modelos .GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
